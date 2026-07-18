@@ -1,0 +1,18 @@
+<!Doctype html>
+<html>
+<body>
+<img src="heads.jpg" id="demo">
+<button type="button" onclick="coinflip()">Flip Coin</button>
+<script>
+function coinflip(){
+//alert((Math.floor(Math.random()*2)));
+num=(Math.floor(Math.random()*2));
+	if(num==0) {
+		document.getElementById("demo").src="tails.jpg";}
+	else {
+		document.getElementById("demo").src="heads.jpg";}
+}
+
+</script>
+</body>
+</html>
